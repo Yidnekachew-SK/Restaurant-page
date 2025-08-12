@@ -1,0 +1,93 @@
+*{
+	box-sizing: border-box;
+}
+
+body{
+	background-color: lightskyblue;
+}
+
+header{
+	padding: 10px;
+	border: 2px solid black;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+}
+
+h1{
+	margin: 0 5px;
+}
+
+nav{
+	align-self: flex-end;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	gap: 15px;
+}
+
+nav button{
+	padding: 5px 25px;
+	margin: 3px 3px;
+}
+
+#content{
+	height: 100%;
+}
+
+.content-header{
+	text-align: center;
+	margin-bottom: 0;
+}
+
+.homePage-content{
+	margin-top: 0;
+	height: 500px;
+	background-color: lightblue;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.home-page{
+	font-size: 17px;
+	font-weight: bold;
+}
+
+.menuPage-content{
+	padding: 10px;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 15px;
+}
+
+.menu-items{
+	height: 400px;
+	padding: 8px;
+	border: 2px solid gray;
+	box-shadow: 2px 3px 5px green;
+	background-color: lightgreen;
+}
+
+.item-name{
+	padding: 3px;
+	font-weight: bold;
+	text-align: center;
+}
+
+.item-description{
+	height: 80%;
+	padding: 5px;
+}
+
+.aboutPage-content{
+	padding: 10px;
+}
+
+.description{
+	text-align: center;
+	height: 100px;
+}
+
+.work-hours li{
+	margin: 5px 0;
+}
